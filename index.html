@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Fraud Detection App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Fraud Detection App</h1>
+
+<select id="type">
+    <option>TRANSFER</option>
+    <option>CASH_OUT</option>
+    <option>PAYMENT</option>
+    <option>DEBIT</option>
+</select>
+
+<input id="amount" placeholder="Amount">
+
+<input id="oldbalanceOrg" placeholder="Old Sender Balance">
+
+<input id="newbalanceOrig" placeholder="New Sender Balance">
+
+<input id="oldbalanceDest" placeholder="Old Receiver Balance">
+
+<input id="newbalanceDest" placeholder="New Receiver Balance">
+
+<button onclick="predictFraud()">
+    Predict
+</button>
+
+<h2 id="result"></h2>
+
+<script src="script.js"></script>
+
+</body>
+</html>
